@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Readex Pro','Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',sans-serif" direction="rtl">
+<defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E3B3B"/><stop offset="1" stop-color="#0A2B2B"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g3)"/>
+<circle cx="600" cy="340" r="150" fill="none" stroke="#1E5C58" stroke-width="2"/>
+<circle cx="600" cy="340" r="112" fill="none" stroke="#7FD8C6" stroke-width="10"/>
+<path d="M528 340 h34 l18 -46 l24 92 l20 -46 h34" fill="none" stroke="#7FD8C6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="640" font-size="140" fill="#EAFBF7" font-weight="700" text-anchor="middle" direction="rtl" >نبض</text>
+<rect x="520" y="676" width="160" height="3" fill="#7FD8C6"/>
+<text x="600" y="730" font-size="30" fill="#7FA9A4" font-weight="400" text-anchor="middle" direction="rtl" >هوية لعيادة رعاية صحية</text>
+<text x="600" y="846" font-size="21" fill="#8A837C" text-anchor="middle" direction="rtl">نموذج مقترح · تصميم شخصي</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Readex Pro','Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',sans-serif" direction="rtl">
+<rect width="1200" height="900" fill="#1B1B1B"/>
+<defs><linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A00"/><stop offset="1" stop-color="#B33C00"/></linearGradient></defs>
+<rect x="300" y="150" width="600" height="600" rx="36" fill="url(#g8)"/>
+<circle cx="760" cy="230" r="90" fill="#FFFFFF" opacity="0.12"/>
+<circle cx="420" cy="660" r="120" fill="#FFFFFF" opacity="0.08"/>
+<text x="600" y="400" font-size="62" fill="#FFFFFF" font-weight="700" text-anchor="middle" direction="rtl" >كل يوم</text>
+<text x="600" y="480" font-size="62" fill="#FFFFFF" font-weight="700" text-anchor="middle" direction="rtl" >تصميم جديد</text>
+<rect x="470" y="540" width="260" height="3" fill="#FFFFFF" opacity="0.6"/>
+<text x="600" y="596" font-size="26" fill="#FFFFFF" font-weight="400" text-anchor="middle" direction="rtl" >منشور سوشيال ميديا · ١٠٨٠×١٠٨٠</text>
+<text x="600" y="820" font-size="26" fill="#7A736C" font-weight="400" text-anchor="middle" direction="rtl" >تصميم منشور لصفحة أعمال</text>
+<text x="600" y="846" font-size="21" fill="#8A837C" text-anchor="middle" direction="rtl">نموذج مقترح · تصميم شخصي</text>
+</svg>

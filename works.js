@@ -1,67 +1,61 @@
 // أضف شغلك هنا: سطر واحد لكل تصميم
 // img = مسار الصورة، cat = القسم (logo / teacher / cert / cloth / other)
+// كل اللي تحت ده نماذج وتصاميم شخصية (مش شغل عملاء)، والأسماء اللي عليها وهمية للعرض.
 const WORKS = [
  {
-  "title": "لوجو مطعم",
-  "desc": "شعار وهوية مطعم",
+  "title": "لوجو قهوة",
+  "desc": "شعار وهوية لمحمصة قهوة",
   "cat": "logo",
-  "img": "assets/works/logo-restaurant.svg",
+  "img": "assets/works/logo-coffee-concept.svg",
   "hero": true
  },
  {
-  "title": "بوستر مدرس لغة عربية",
-  "desc": "إعلان حجز للسوشيال ميديا",
+  "title": "لوجو معمار",
+  "desc": "هوية لمكتب تصميم معماري",
+  "cat": "logo",
+  "img": "assets/works/logo-arch.svg",
+  "hero": true
+ },
+ {
+  "title": "بوستر مراجعة لغة عربية",
+  "desc": "إعلان للسوشيال ميديا",
   "cat": "teacher",
-  "img": "assets/works/poster-arabic.svg",
+  "img": "assets/works/poster-revision.svg",
   "hero": true
  },
  {
-  "title": "شهادة تقدير",
-  "desc": "جاهزة للطباعة",
-  "cat": "cert",
-  "img": "assets/works/certificate.svg",
-  "hero": true
- },
- {
-  "title": "لوجو شركة مقاولات",
-  "desc": "شعار بسيط وقوي",
+  "title": "لوجو نبض",
+  "desc": "هوية لعيادة رعاية صحية",
   "cat": "logo",
-  "img": "assets/works/logo-company.svg",
+  "img": "assets/works/logo-pulse.svg",
   "hero": false
  },
  {
-  "title": "لوجو كافيه",
-  "desc": "شعار لمحل قهوة",
-  "cat": "logo",
-  "img": "assets/works/logo-coffee.svg",
-  "hero": false
- },
- {
-  "title": "بوستر مدرس رياضيات",
-  "desc": "تصميم لحملة الحصص",
-  "cat": "teacher",
-  "img": "assets/works/poster-math.svg",
-  "hero": false
- },
- {
-  "title": "براند ملابس",
-  "desc": "شعار وهوية",
-  "cat": "cloth",
-  "img": "assets/works/clothing-brand.svg",
-  "hero": false
- },
- {
-  "title": "بوست تخفيضات",
-  "desc": "تصميم لصفحة محل",
+  "title": "بوستر خصومات",
+  "desc": "إعلان لمتجر",
   "cat": "other",
-  "img": "assets/works/social-sale.svg",
+  "img": "assets/works/poster-sale.svg",
   "hero": false
  },
  {
-  "title": "فلاير وكروت",
-  "desc": "مطبوعات",
+  "title": "بوستر معرض خط عربي",
+  "desc": "بوستر ثقافي حروفي",
   "cat": "other",
-  "img": "assets/works/flyer-cards.svg",
+  "img": "assets/works/poster-type.svg",
+  "hero": false
+ },
+ {
+  "title": "بورد هوية مخبز",
+  "desc": "هوية بصرية: لوجو وألوان وخط",
+  "cat": "other",
+  "img": "assets/works/brand-bakery.svg",
+  "hero": false
+ },
+ {
+  "title": "منشور سوشيال ميديا",
+  "desc": "تصميم منشور لصفحة أعمال",
+  "cat": "other",
+  "img": "assets/works/social-post.svg",
   "hero": false
  }
 ];

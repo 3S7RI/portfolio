@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Readex Pro','Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',sans-serif" direction="rtl">
+<rect width="1200" height="900" fill="#14100E"/>
+<circle cx="1080" cy="120" r="150" fill="#FF6A00"/>
+<circle cx="120" cy="800" r="120" fill="none" stroke="#FF6A00" stroke-width="12" opacity="0.85"/>
+<text x="560" y="330" font-size="124" fill="#FFFFFF" font-weight="700" text-anchor="middle" direction="rtl" >لغة عربية</text>
+<text x="560" y="414" font-size="52" fill="#FF6A00" font-weight="400" text-anchor="middle" direction="rtl" >مراجعة نهائية</text>
+<text x="560" y="478" font-size="28" fill="#BDB6B0" font-weight="400" text-anchor="middle" direction="rtl" >الثانوية العامة · شرح ومراجعة وتدريبات</text>
+<rect x="380" y="546" width="360" height="88" rx="44" fill="#FF6A00"/>
+<text x="560" y="604" font-size="34" fill="#160C03" font-weight="700" text-anchor="middle" direction="rtl" >احجز مكانك</text>
+<text x="560" y="726" font-size="26" fill="#8C8681" font-weight="400" text-anchor="middle" direction="rtl" >تصميم إعلاني للسوشيال ميديا · مقاس ١٠٨٠×١٣٥٠</text>
+<text x="600" y="846" font-size="21" fill="#8A837C" text-anchor="middle" direction="rtl">نموذج مقترح · تصميم شخصي</text>
+</svg>

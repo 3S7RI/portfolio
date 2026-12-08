@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Readex Pro','Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',sans-serif" direction="rtl">
+<rect width="1200" height="900" fill="#F7EFE3"/>
+<g stroke="#E3D5C3" stroke-width="2"><line x1="600" y1="80" x2="600" y2="820"/><line x1="80" y1="560" x2="1120" y2="560"/></g>
+<g transform="translate(880 250)">
+<circle r="86" fill="none" stroke="#8A5A2B" stroke-width="10"/>
+<g stroke="#8A5A2B" stroke-width="10" stroke-linecap="round"><path d="M0 34 V-30"/><path d="M-30 20 V-14"/><path d="M30 20 V-14"/><path d="M-30 -14 c14 -26 46 -26 60 0" fill="none"/></g>
+</g>
+<text x="880" y="430" font-size="92" fill="#5A3A1C" font-weight="700" text-anchor="middle" direction="rtl" >مخبز</text>
+<text x="880" y="486" font-size="26" fill="#8A6A4A" font-weight="400" text-anchor="middle" direction="rtl" >مخبوزات طازة كل يوم</text>
+<text x="320" y="640" font-size="26" fill="#8A6A4A" font-weight="600" text-anchor="middle" direction="rtl" >الألوان</text>
+<rect x="180" y="664" width="76" height="76" rx="12" fill="#5A3A1C" stroke="#E0D2BF"/>
+<rect x="272" y="664" width="76" height="76" rx="12" fill="#C98B4B" stroke="#E0D2BF"/>
+<rect x="364" y="664" width="76" height="76" rx="12" fill="#EBD9C0" stroke="#E0D2BF"/>
+<rect x="456" y="664" width="76" height="76" rx="12" fill="#FFF9F1" stroke="#E0D2BF"/>
+<rect x="548" y="664" width="76" height="76" rx="12" fill="#2B211A" stroke="#E0D2BF"/>
+<text x="320" y="150" font-size="26" fill="#8A6A4A" font-weight="600" text-anchor="middle" direction="rtl" >الخط</text>
+<text x="320" y="230" font-size="96" fill="#5A3A1C" font-weight="700" text-anchor="middle" direction="rtl" >أبجد</text>
+<text x="320" y="300" font-size="24" fill="#8A6A4A" font-weight="400" text-anchor="middle" direction="rtl" >هوية بصرية · بورد عرض</text>
+<text x="600" y="846" font-size="21" fill="#8A837C" text-anchor="middle" direction="rtl">نموذج مقترح · تصميم شخصي</text>
+</svg>

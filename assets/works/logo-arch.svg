@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="'Readex Pro','Segoe UI',Tahoma,'Geeza Pro','Noto Sans Arabic',sans-serif" direction="rtl">
+<rect width="1200" height="900" fill="#0F1A2B"/>
+<g stroke="#1E2E45" stroke-width="1">
+<line x1="0" y1="0" x2="0" y2="900"/>
+<line x1="100" y1="0" x2="100" y2="900"/>
+<line x1="200" y1="0" x2="200" y2="900"/>
+<line x1="300" y1="0" x2="300" y2="900"/>
+<line x1="400" y1="0" x2="400" y2="900"/>
+<line x1="500" y1="0" x2="500" y2="900"/>
+<line x1="600" y1="0" x2="600" y2="900"/>
+<line x1="700" y1="0" x2="700" y2="900"/>
+<line x1="800" y1="0" x2="800" y2="900"/>
+<line x1="900" y1="0" x2="900" y2="900"/>
+<line x1="1000" y1="0" x2="1000" y2="900"/>
+<line x1="1100" y1="0" x2="1100" y2="900"/>
+<line x1="1200" y1="0" x2="1200" y2="900"/>
+<line x1="0" y1="0" x2="1200" y2="0"/>
+<line x1="0" y1="100" x2="1200" y2="100"/>
+<line x1="0" y1="200" x2="1200" y2="200"/>
+<line x1="0" y1="300" x2="1200" y2="300"/>
+<line x1="0" y1="400" x2="1200" y2="400"/>
+<line x1="0" y1="500" x2="1200" y2="500"/>
+<line x1="0" y1="600" x2="1200" y2="600"/>
+<line x1="0" y1="700" x2="1200" y2="700"/>
+<line x1="0" y1="800" x2="1200" y2="800"/>
+<line x1="0" y1="900" x2="1200" y2="900"/>
+</g>
+<rect x="44" y="44" width="1112" height="812" fill="none" stroke="#2A3C57" stroke-width="2"/>
+<g transform="translate(600 340)" stroke="#D9A544" fill="none" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-160 150 V-20 A160 120 0 0 1 160 -20 V150"/>
+<path d="M-60 150 V36 A60 44 0 0 1 60 36 V150" fill="#D9A544" stroke="none" opacity="0.92"/>
+<path d="M-205 150 H205"/>
+</g>
+<text x="600" y="620" font-size="132" fill="#F2E7D2" font-weight="700" text-anchor="middle" direction="rtl" >معمار</text>
+<text x="600" y="686" font-size="30" fill="#8FA3BF" font-weight="400" text-anchor="middle" direction="rtl" >هوية لمكتب تصميم معماري</text>
+<text x="600" y="846" font-size="21" fill="#4B5F7D" text-anchor="middle" direction="rtl">نموذج مقترح · تصميم شخصي</text>
+</svg>
