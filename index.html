@@ -150,7 +150,7 @@ h2{font-size:clamp(1.65rem,7vw,2.5rem);line-height:1.25;margin:.35em 0 .25em;fon
 @media (prefers-reduced-motion:reduce){.stack .card{animation:none}.orbs i{animation:none}.hero h1 .hl::after{animation:none;transform:scaleX(1)}.eyebrow::before{animation:none}}
 
 /* ===== الشغل ===== */
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 0 20px;scrollbar-width:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 10px;margin:0 0 20px}
 .chips::-webkit-scrollbar{display:none}
 .chip{
   flex:0 0 auto;font:inherit;font-size:.88rem;padding:8px 18px;border-radius:999px;cursor:pointer;
@@ -421,17 +421,20 @@ dialog#lb .lb-close{
   onScroll();
 
   /* ===== ظهور تدريجي ===== */
-  var revealables=document.querySelectorAll('.reveal');
+  var io=null;
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){
+    io=new IntersectionObserver(function(entries){
       entries.forEach(function(e){
         if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
       });
     },{rootMargin:'0px 0px -6% 0px',threshold:.12});
-    revealables.forEach(function(el){io.observe(el)});
-  }else{
-    revealables.forEach(function(el){el.classList.add('in')});
   }
+  function observeReveals(){
+    document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+      if(io){io.observe(el)}else{el.classList.add('in')}
+    });
+  }
+  observeReveals();
 
   /* ===== الأعمال ===== */
   var works=(typeof WORKS!=='undefined'&&Array.isArray(WORKS))?WORKS:[];
@@ -527,7 +530,7 @@ dialog#lb .lb-close{
     });
   }
 
-  render(); buildChips();
+  render(); buildChips(); observeReveals();
 
   /* صور الهيرو */
   var heroPics=works.filter(function(w){return w.hero&&w.img}).concat(works.filter(function(w){return !w.hero&&w.img}));
